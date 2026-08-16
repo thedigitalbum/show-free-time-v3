@@ -1,0 +1,6 @@
+{
+  "name": "Show Free Time",
+  "description": "Instantly see free blocks of time on your calendar or combination of calendars in the clearest, least cluttered way possible.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Show Free Time",
+  "short_name": "Free Time",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDF8FF",
+  "theme_color": "#6750A4",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
